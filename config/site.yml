@@ -105,13 +105,16 @@ footer_nav:
   - { label: "Mon chien peut-il manger… ?", url: /outils/mon-chien-peut-il-manger/ }
   - { label: À propos, url: /about/ }
   - { label: Contact, url: /contact/ }
+  - { label: Confidentialité, url: /politique-de-confidentialite/ }
 
 footer:
   about: "Un guide indépendant, sans publicité ni liens commerciaux, pour prendre soin de son chien avec des informations vérifiées."
   legal: "Guide indépendant, sans publicité. Nos contenus ne remplacent pas l'avis d'un vétérinaire."
 
 # Mesure d'audience : passer à true si Google Analytics (Site Kit) est actif → bandeau de consentement.
-analytics: false
+analytics: true
+# Propriété GA4 chargée par le thème après accord. Ne pas activer aussi Analytics dans Site Kit (double comptage).
+analytics_id: G-P2ML7E9HP6
 
 # Encadré d'urgence affiché sur les articles de ces rubriques.
 urgence_categories: [sante-chien]
