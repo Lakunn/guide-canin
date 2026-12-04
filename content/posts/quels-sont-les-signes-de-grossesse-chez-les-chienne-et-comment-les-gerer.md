@@ -1,83 +1,138 @@
 ---
-title: 'Guide Ultime pour Prendre Soin d’une Chienne Enceinte : Conseils Essentiels pour une Grossesse Saine'
+title: "Chienne gestante : durée, confirmation, mise bas et urgences à connaître"
 slug: quels-sont-les-signes-de-grossesse-chez-les-chienne-et-comment-les-gerer
 status: publish
 date: '2024-05-29T13:11:00'
-origin: import
+origin: rewrite
 wp_id: 338
 url: https://guidecanin.fr/quels-sont-les-signes-de-grossesse-chez-les-chienne-et-comment-les-gerer/
-seo_title: 'Guide Ultime pour Prendre Soin d''une Chienne Enceinte : Conseils Essentiels pour une Grossesse Saine - Guide Canin'
-meta_description: Être propriétaire d'une chienne est une expérience enrichissante, et il est essentiel de prendre soin de son animal tout au long de sa vie.
+seo_title: "Chienne gestante : durée, examens, mise bas et urgences"
+meta_description: "Gestation de la chienne : 62 à 64 jours (Merck), examens de confirmation, stades de la mise bas et signes de dystocie qui exigent d'appeler le vétérinaire."
+keyword: gestation chienne
+keywords_secondaires:
+  - chienne enceinte signes
+  - durée gestation chienne
+  - mise bas chienne
+  - confirmer gestation chienne
 categories:
 - blog
 - tout-savoir-accessoires-chien
 cover_id: 488
+dek: "Quand confirmer la gestation, combien de temps dure-t-elle, comment se déroule la mise bas et quand appeler le vétérinaire sans attendre : le calendrier du Manuel vétérinaire Merck, en tableaux. Les signes visibles et l'alimentation ne sont pas détaillés par nos sources : nous le disons."
+essentiel:
+  - "La gestation dure **environ 62 à 64 jours** d'après le Manuel Merck ; le RSPCA indique 56 à 70 jours, 63 en moyenne. La date de saillie ne coïncide pas toujours avec la conception."
+  - "Seul le **vétérinaire** confirme : échographie fiable à 25-35 jours, test sanguin à la relaxine à 30-35 jours, radiographies pour compter les chiots après le jour 55."
+  - "Appelez sans attendre si le **premier stade dépasse 24 h**, si plus de 1 à 4 heures séparent deux chiots, ou si la chienne est en grande détresse (Merck). Ne donnez ni calcium ni ocytocine sans avis du vétérinaire."
+  - "Si vous envisagez une portée, **prévenez le vétérinaire dès les premières chaleurs** (Merck)."
 ---
 
-### La grossesse chez les chiens est une période cruciale qui nécessite une attention particulière pour assurer la santé et le bien\-être de la chienne et de ses chiots.
+Les articles sur la chienne gestante abondent en conseils d'alimentation et de « signes » à surveiller. Les sources vétérinaires lues sont plus sobres : elles décrivent des **examens datés**, une **mise bas en trois stades** et des **critères d'urgence**. Cet article s'appuie sur la page du Manuel vétérinaire Merck consacrée à la reproduction (mise à jour de juin 2026) et sur le RSPCA. Il ne donne ni dose ni médicament.
 
-### Premier conseil : Profitez un maximum de votre chienne et de cette période magnifique 😊
+## Combien de temps dure la gestation ?
 
-### Que vous soyez un éleveur professionnel ou un propriétaire de chien pour la première fois, comprendre les besoins spécifiques d’une chienne enceinte est essentiel pour une gestation réussie. Ce guide vous fournira les conseils les plus importants pour prendre soin de votre chienne pendant cette période spéciale.
+| Source | Durée indiquée |
+|---|---|
+| **Manuel Merck** | « Environ 62 à 64 jours » ; la date de saillie ne correspond pas toujours à celle de la conception, et la durée varie avec la race et la taille de la portée |
+| **RSPCA** | 56 à 70 jours, 63 en moyenne (neuf semaines) |
 
-## 1\. **Consultations Vétérinaires Régulières**
+Les deux sources ne donnent pas la même fourchette : c'est le vétérinaire qui date la gestation de votre chienne.
 
-#### **Visites Pratiques**
+## Comment confirmer une gestation ?
 
-- **Planifiez des visites vétérinaires régulières :** Assurez\-vous que votre chienne enceinte consulte un vétérinaire au moins une fois par trimestre. Ces visites permettent de suivre l’évolution de la grossesse et de détecter tout problème potentiel.
-- **Échographies et Radiographies :** Les échographies sont essentielles pour confirmer la grossesse, évaluer le nombre de chiots et surveiller leur développement. Les radiographies, effectuées plus tard dans la grossesse, permettent de vérifier la taille des chiots et la configuration du bassin.
+Les signes visibles (ventre, comportement) ne sont pas détaillés par les pages que nous avons lues. Seul le vétérinaire peut confirmer :
 
-## 2\. **Nutrition et Alimentation**
+| Examen | Quand (Merck) |
+|---|---|
+| **Palpation de l'utérus** | Vers le jour 21 |
+| **Échographie** | Fiable à 25-35 jours ; confirme aussi que les fœtus sont vivants |
+| **Test sanguin à la relaxine** | Jours 30 à 35 |
+| **Radiographie** | Squelettes visibles après environ le jour 45 ; après le jour 55, c'est le meilleur moyen de compter la portée |
 
-#### **Régime Alimentaire Spécifique**
+Merck rappelle aussi que 60 % des chiennes qui ont été saillies par erreur ne deviennent pas gestantes : confirmez avant de décider d'un traitement.
 
-- **Passez à une nourriture pour chiennes enceintes ou allaitantes :** Ces aliments sont enrichis en nutriments essentiels comme les protéines, les vitamines et les minéraux, qui sont cruciaux pour la santé de la mère et le développement des chiots.
-- **Augmentez progressivement la quantité de nourriture :** À partir du milieu de la grossesse, augmentez la quantité de nourriture pour répondre aux besoins énergétiques accrus de la chienne. Les besoins nutritionnels augmentent considérablement, surtout au troisième trimestre.
+## Que se passe-t-il pendant les chaleurs ?
 
-#### **Hydratation**
+D'après Merck, une chienne a en général des chaleurs deux fois par an (intervalle de 4 à 13 mois, 7 en moyenne). Le RSPCA décrit des signes : agitation, vulve gonflée, pertes sanglantes ou roses, miction plus fréquente, mamelles gonflées.
 
-- **Assurez\-vous que la chienne a toujours accès à de l’eau fraîche :** Une hydratation adéquate est cruciale pour la santé générale et la lactation.
+| Phase | Durée moyenne (Merck) |
+|---|---|
+| Proœstrus | Environ 9 jours (de 2 jours à 3 semaines) |
+| Œstrus | Environ 9 jours en moyenne |
+| Diœstrus | Environ 2 mois |
 
-## 3\. **Préparation à la Mise Bas**
+Si vous envisagez de faire reproduire votre chienne, Merck demande de prévenir le vétérinaire dès les premières chaleurs. Le RSPCA conseille de la faire stériliser sauf si l'on élève, et de vérifier avec le vétérinaire que sa santé et son caractère conviennent à la reproduction.
 
-#### **Préparation du Lieu de Mise Bas**
+<figure class="alignright">
+<img src="media/gestation-chienne-chiot-six-semaines.webp" alt="Femme qui tient un chiot blanc et beige dans les bras, dans un jardin" loading="lazy">
+<figcaption>Photo : Gary Lee Todd, domaine public (Flickr).</figcaption>
+</figure>
 
-- **Créez un espace sûr et confortable :** Préparez un box de mise bas propre, calme et confortable, avec des couvertures propres et une température contrôlée pour que la chienne puisse y mettre bas en toute sécurité.
-- **Surveillez la chienne :** Observez de près la chienne à l’approche de la date prévue pour la mise bas. Soyez prêt à intervenir si elle montre des signes de difficulté.
+## Comment se déroule la mise bas ?
 
-#### **Signes de Mise Bas**
+La chienne doit pouvoir mettre bas dans un lieu familier et calme : un endroit inconnu ou des inconnus peuvent la gêner, surtout pour une première portée (Merck). Une baisse de la température rectale précède la mise bas de 8 à 24 heures.
 
-- **Comportement :** La chienne peut commencer à chercher un endroit pour mettre bas, devenir plus agitée, ou essayer de se cacher.
-- **Physiologie :** Vous pourriez observer des contractions ou des pertes vaginales. Assurez\-vous d’être préparé à intervenir si nécessaire.
+| Stade | Ce qui se passe (Merck) | Durée |
+|---|---|---|
+| **I** | Contractions invisibles : agitation, nidification, refus de manger, vomissements, halètement, tremblements, écoulement clair | 12 à 24 h |
+| **II** | Naissance des chiots, en général à moins de 1 à 2 heures d'intervalle | Peut durer jusqu'à 24 h |
+| **III** | Expulsion du placenta ; les stades II et III alternent | Pendant la portée |
 
-## 4\. **Soins Postnataux**
+## Quand appeler le vétérinaire sans attendre ?
 
-#### **Assistance à la Mise Bas**
+C'est la partie la plus importante. Merck décrit la dystocie (mise bas difficile) comme une urgence :
 
-- **Surveillez la mise bas :** Soyez présent pour aider la chienne si elle rencontre des difficultés. Assurez\-vous que les chiots naissent correctement et qu’ils commencent à téter immédiatement pour obtenir le colostrum.
-- **Nettoyage :** Aidez à nettoyer les chiots si nécessaire et assurez\-vous qu’ils sont actifs et en bonne santé.
+| Signe | Seuil de Merck |
+|---|---|
+| Stade I trop long | Plus de 24 heures |
+| Stade II trop long | Plus de 12 à 24 heures |
+| Intervalle entre deux chiots | Plus de 1 à 4 heures |
+| Chiots | Mort-nés ou presque |
+| Chienne | Détresse excessive |
 
-#### **Nutrition Postnatale**
+Merck précise que le calcium et l'ocytocine **ne doivent pas être donnés sans l'avis précis d'un vétérinaire**. Si les mesures médicales échouent, une césarienne est nécessaire. En cas de doute, appelez : ne comptez pas les heures à la place du vétérinaire.
 
-- **Continuez à fournir une alimentation de haute qualité :** La chienne allaitante aura besoin de nourriture spéciale pour soutenir la lactation et sa propre récupération. Assurez\-vous que sa nourriture est riche en nutriments pour répondre aux besoins accrus.
+## Que surveiller après la naissance ?
 
-## 5\. **Suivi de la Santé des Chiots**
+| Point | Repère de Merck |
+|---|---|
+| **Écoulements (lochies)** | Rouge foncé à noirs et abondants les premiers jours ; une hémorragie importante est rare et demande le vétérinaire |
+| **Métrite** | Efforts continus, écoulement, fièvre, abattement : consulter |
+| **Hypocalcémie de lactation** | Surtout chez les chiennes de moins de 20 kg ; une alimentation inadaptée l'aggrave |
+| **Chiots** | Peser dès qu'ils sont secs, puis deux fois par jour la première semaine ; une perte de poids après 24 h est un problème ; ils doivent prendre environ 10 % de leur poids par jour |
 
-#### **Vérification des Chiots**
+## Et l'alimentation de la chienne gestante ?
 
-- **Surveillez leur développement :** Assurez\-vous que les chiots sont actifs, prennent du poids et semblent en bonne santé. Toute anomalie doit être signalée immédiatement au vétérinaire.
-- **Consultations vétérinaires pour les chiots :** Dès que les chiots sont assez grands, faites\-les examiner par un vétérinaire pour vérifier leur santé générale et commencer le programme de vaccination approprié.
+Les pages lues n'en donnent pas le détail : Merck évoque seulement qu'un régime inadapté aggrave l'hypocalcémie de lactation. Nous ne donnons donc pas de ration. Demandez à votre vétérinaire le régime adapté à la race, au stade de la gestation et à la taille de la portée. Un aliment complet adapté au stade de vie reste la base : voir [comment choisir ses croquettes](/meilleur-marque-croquette-pour-chien-2/).
 
-## 6\. **Conseils Spécifiques selon la Taille et la Race**
+<section class="faq" markdown="1">
 
-- **Petites Races :** Les petites races peuvent avoir des difficultés lors de la mise bas en raison de la taille des chiots. Une attention particulière et une préparation pour une aide éventuelle sont nécessaires.
-- **Grandes Races :** Les grandes races nécessitent plus d’espace pour la mise bas et peuvent nécessiter une assistance vétérinaire plus fréquente en raison de la taille des chiots.
-- **Races Actives :** Assurez\-vous que la chienne continue à faire de l’exercice modéré pendant la grossesse et qu’elle reçoit une stimulation mentale adaptée.
+## Questions fréquentes
 
-### Conclusion
+### Combien de temps dure la gestation d'une chienne ?
 
-Prendre soin d’une chienne enceinte nécessite une attention particulière aux détails et un engagement envers sa santé et son bien\-être. En suivant ces conseils, vous pouvez aider à garantir une grossesse saine et un bon départ pour les chiots. N’oubliez pas que chaque chienne est unique, et il est essentiel d’adapter les soins aux besoins spécifiques de chaque individu. Consultez toujours votre vétérinaire pour des recommandations personnalisées et assurez\-vous que vous êtes bien préparé pour chaque étape de la grossesse.
+Environ 62 à 64 jours d'après le Manuel Merck, 56 à 70 jours (63 en moyenne) d'après le RSPCA.
 
----
+### À partir de quand peut-on confirmer une gestation ?
 
-J’espère que cet article vous sera utile pour guider vos lecteurs dans les soins à apporter aux chiennes enceintes. Si vous avez besoin de détails supplémentaires ou d’ajustements, n’hésitez pas à me le faire savoir !
+La palpation est possible vers le jour 21, l'échographie est fiable à 25-35 jours et le test à la relaxine à 30-35 jours, d'après Merck.
+
+### Combien de temps entre deux chiots ?
+
+En général moins de 1 à 2 heures ; au-delà de 1 à 4 heures, Merck considère qu'il y a urgence.
+
+### Puis-je donner du calcium à ma chienne pour faciliter la mise bas ?
+
+Non, pas sans l'avis précis du vétérinaire (Merck).
+
+### À quel âge stériliser une chienne ?
+
+Merck indique vers 6 mois pour les femelles, 12 à 24 mois pour les races de plus de 20 kg. Décidez avec le vétérinaire.
+
+</section>
+
+## Sources
+
+- Manuel vétérinaire Merck, version propriétaires, [« Management of Reproduction in Dogs »](https://www.merckvetmanual.com/dog-owners/reproductive-disorders-of-dogs/management-of-reproduction-in-dogs), mise à jour de juin 2026, consultée le 4 décembre 2026.
+- Manuel vétérinaire Merck, version propriétaires, [« Routine Health Care of Dogs »](https://www.merckvetmanual.com/dog-owners/routine-care-of-dogs/routine-health-care-of-dogs), consultée le 4 décembre 2026 (âge de stérilisation).
+- RSPCA, [page « Dogs »](https://www.rspca.org.uk/adviceandwelfare/pets/dogs) (reproduction) et [« Health »](https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health), consultées le 4 décembre 2026.
+- Non trouvés dans les sources lues : signes de gestation observables et alimentation pendant la gestation.
