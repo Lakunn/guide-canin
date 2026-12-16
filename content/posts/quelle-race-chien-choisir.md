@@ -90,7 +90,7 @@ La PDSA, une association vétérinaire britannique, publie un calcul, mis à jou
 | Chien moyen | £531 | £83 | £9 000 à £14 000 |
 | Grand chien | £560 | £116 | £8 200 à £18 800 |
 
-Le coût mensuel de la PDSA couvre les visites et rappels vétérinaires, les antiparasitaires, l'assurance, la nourriture, les jouets, les sacs et le dentifrice. Il **exclut** l'achat du chien, les frais vétérinaires en cas de maladie, les régimes spéciaux, la garderie, la pension, le toilettage et les cours d'éducation. Le calcul multiplie le coût mensuel par l'espérance de vie de chaque taille, tirée d'une étude publiée dans *The Veterinary Journal* en 2013. Pour un chiffrage adapté à la France, utilisez [le calculateur de budget](/outils/budget-chien/) de ce site.
+Le coût mensuel de la PDSA couvre les visites et rappels vétérinaires (voir [les vaccins du chien et leur prix en France](/vaccin-chien/)), les antiparasitaires, l'assurance, la nourriture, les jouets, les sacs et le dentifrice. Il **exclut** l'achat du chien, les frais vétérinaires en cas de maladie, les régimes spéciaux, la garderie, la pension, le toilettage et les cours d'éducation. Le calcul multiplie le coût mensuel par l'espérance de vie de chaque taille, tirée d'une étude publiée dans *The Veterinary Journal* en 2013. Pour un chiffrage adapté à la France, utilisez [le calculateur de budget](/outils/budget-chien/) de ce site.
 
 <figure class="alignleft">
 <img src="media/choisir-race-promenade.webp" alt="Chien en promenade en extérieur, tenu en laisse" loading="lazy">

@@ -35,7 +35,7 @@ L'AVSAB, la société américaine des vétérinaires comportementalistes, rappel
 
 ## Faut-il attendre la fin des vaccins ?
 
-Non, selon l'AVSAB. Les chiots peuvent commencer des cours d'éducation pour chiots dès **7 à 8 semaines**, s'ils ont reçu une première vaccination au moins 7 jours avant le premier cours, un vermifuge, et que les rappels suivent le calendrier. Le risque infectieux se gère par des précautions simples :
+Non, selon l'AVSAB. Les chiots peuvent commencer des cours d'éducation pour chiots dès **7 à 8 semaines**, s'ils ont reçu une première vaccination au moins 7 jours avant le premier cours, un vermifuge, et que les rappels suivent le [calendrier de vaccination du chiot](/vaccin-chien/). Le risque infectieux se gère par des précautions simples :
 
 - choisir des cours sur sol propre, avec des chiots vaccinés ;
 - éviter, avant la fin des vaccins, les lieux très fréquentés par des chiens inconnus (aires de toilettage canin, parcs à chiens, caniveaux) ;
