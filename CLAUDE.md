@@ -13,7 +13,7 @@ Ce dépôt pilote le site WordPress guidecanin.fr (guide pratique sur les chiens
 
 ## Écriture
 
-**Pause des nouveaux articles depuis le 18/11/2026** : on réécrit d'abord les 17 contenus importés, dans l'ordre de `keywords/reecritures.md`. Aucun nouvel article tant que cette file n'est pas vide.
+**Nouveaux articles : 2 par semaine depuis le 16/12/2026.** La file des réécritures (`keywords/reecritures.md`) est vide depuis le 04/12/2026 ; on reste à 2 articles par semaine tant que Google n'a pas réévalué le site (rapport d'indexation à relire vers le 10/01/2027).
 
 Les sujets de fond viennent de la carte des mots-clés (`config/keywords.yml`, `keywords/calendrier.md`), régénérée le 1er du mois ; l'actualité, de `veille/`. Voir l'étape 0 du skill de contenu.
 
