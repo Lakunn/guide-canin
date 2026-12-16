@@ -321,28 +321,28 @@ add_filter(
 		return array_merge( (array) $ids, $noindex );
 	}
 );
-/* Le filtre par identifiants ci-dessus n'agit pas sur le sitemap Yoast de ce site (constaté le 16/12/2026 :
-   pages noindex et contenus canonicalisés ailleurs toujours listés). On filtre donc entrée par entrée :
-   un contenu en noindex ou dont la canonical pointe ailleurs sort du sitemap. */
-add_filter(
-	'wpseo_sitemap_entry',
-	function ( $url, $type, $post ) {
-		if ( 'post' !== $type || ! is_object( $post ) || empty( $post->ID ) ) {
-			return $url;
-		}
-		if ( get_post_meta( $post->ID, 'vr_noindex', true ) ) {
-			return false;
-		}
-		$canonical = (string) get_post_meta( $post->ID, 'vr_canonical', true );
-		$canonical = ( '' === $canonical || 0 === strpos( $canonical, 'http' ) ) ? $canonical : home_url( $canonical );
-		if ( '' !== $canonical && untrailingslashit( $canonical ) !== untrailingslashit( get_permalink( $post->ID ) ) ) {
-			return false;
-		}
+/* Le sitemap public (/sitemap_index.xml) est produit par Rank Math, pas par Yoast (constaté le 16/12/2026 :
+   les filtres Yoast ci-dessus restaient sans effet, pages noindex et contenus canonicalisés ailleurs listés).
+   On filtre entrée par entrée, pour les deux extensions : un contenu en noindex ou dont la canonical pointe
+   ailleurs sort du sitemap. */
+function vr_sitemap_entry( $url, $type, $post ) {
+	if ( 'post' !== $type || ! is_object( $post ) || empty( $post->ID ) ) {
 		return $url;
-	},
-	10,
-	3
-);
+	}
+	if ( get_post_meta( $post->ID, 'vr_noindex', true ) ) {
+		return false;
+	}
+	$canonical = (string) get_post_meta( $post->ID, 'vr_canonical', true );
+	$canonical = ( '' === $canonical || 0 === strpos( $canonical, 'http' ) ) ? $canonical : home_url( $canonical );
+	if ( '' !== $canonical && untrailingslashit( $canonical ) !== untrailingslashit( get_permalink( $post->ID ) ) ) {
+		return false;
+	}
+	return $url;
+}
+add_filter( 'wpseo_sitemap_entry', 'vr_sitemap_entry', 10, 3 );
+add_filter( 'rank_math/sitemap/entry', 'vr_sitemap_entry', 10, 3 );
+/* Petit site : pas de cache de sitemap, pour que les sorties prennent effet sans attendre. */
+add_filter( 'rank_math/sitemap/enable_caching', '__return_false' );
 
 /* Yoast n'imprime pas de balise robots sur ce site : le noindex posé depuis git est écrit ici, en balise et en
    en-tête HTTP, quelle que soit l'extension SEO active. */
