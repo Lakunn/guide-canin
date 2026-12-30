@@ -9,6 +9,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+/** Texte brut pour le JSON-LD : sans balises HTML ni entités (&rsquo;…). */
+function vr_schema_text( $value ) {
+	return trim( html_entity_decode( wp_strip_all_tags( (string) $value ), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
+}
+
 function vr_schema_person() {
 	$home   = home_url( '/' );
 	$person = array(
@@ -41,7 +46,7 @@ function vr_schema_breadcrumb( array $trail ) {
 		$items[] = array(
 			'@type'    => 'ListItem',
 			'position' => $i + 1,
-			'name'     => $crumb[0],
+			'name'     => vr_schema_text( $crumb[0] ),
 			'item'     => $crumb[1],
 		);
 	}
@@ -65,8 +70,8 @@ function vr_schema_faq( $html ) {
 		if ( count( $split ) < 2 ) {
 			continue;
 		}
-		$q = trim( wp_strip_all_tags( $split[0] ) );
-		$a = trim( preg_replace( '/\s+/', ' ', wp_strip_all_tags( $split[1] ) ) );
+		$q = vr_schema_text( $split[0] );
+		$a = preg_replace( '/\s+/u', ' ', vr_schema_text( $split[1] ) );
 		if ( $q && $a ) {
 			$qa[] = array(
 				'@type'          => 'Question',
@@ -88,10 +93,17 @@ function vr_schema_faq( $html ) {
 	);
 }
 
+/*
+ * Le graphe de Yoast ne contient ni BlogPosting ni FAQPage, et celui de Rank Math est coupé (inc/seo.php) :
+ * le thème imprime donc le sien, même quand une extension SEO est active, et fait taire les deux autres.
+ */
+add_filter( 'wpseo_json_ld_output', '__return_false', 99 );
+add_filter( 'rank_math/json_ld', '__return_empty_array', 999 );
+
 add_action(
 	'wp_head',
 	function () {
-		if ( vr_seo_plugin_active() || is_404() || is_search() ) {
+		if ( is_404() || is_search() ) {
 			return;
 		}
 		$home  = home_url( '/' );
@@ -132,10 +144,10 @@ add_action(
 				'@type'            => 'BlogPosting',
 				'@id'              => $url . '#article',
 				'mainEntityOfPage' => $url,
-				'headline'         => wp_strip_all_tags( get_the_title( $post ) ),
+				'headline'         => vr_schema_text( get_the_title( $post ) ),
 				'description'      => vr_meta_description(),
 				'datePublished'    => get_the_date( DATE_W3C, $post ),
-				'dateModified'     => get_the_modified_date( DATE_W3C, $post ),
+				'dateModified'     => get_post_timestamp( $post, 'modified' ) > get_post_timestamp( $post ) ? get_the_modified_date( DATE_W3C, $post ) : get_the_date( DATE_W3C, $post ),
 				'author'           => array( '@id' => $home . '#person' ),
 				'publisher'        => array( '@id' => $home . '#person' ),
 				'isPartOf'         => array( '@id' => $home . '#website' ),
@@ -144,11 +156,11 @@ add_action(
 				'breadcrumb'       => array( '@id' => $url . '#breadcrumb' ),
 			);
 			if ( $cat ) {
-				$article['articleSection'] = $cat->name;
+				$article['articleSection'] = vr_schema_text( $cat->name );
 			}
 			$essentiel = vr_essentiel( $post );
 			if ( $essentiel ) {
-				$article['abstract'] = implode( ' ', $essentiel );
+				$article['abstract'] = vr_schema_text( implode( ' ', $essentiel ) );
 			}
 			if ( has_post_thumbnail( $post ) ) {
 				$article['image'] = get_the_post_thumbnail_url( $post, 'vr-cover' );
@@ -165,7 +177,7 @@ add_action(
 				'@type'         => 'WebPage',
 				'@id'           => $url . '#webpage',
 				'url'           => $url,
-				'name'          => wp_strip_all_tags( get_the_title( $post ) ),
+				'name'          => vr_schema_text( get_the_title( $post ) ),
 				'description'   => vr_meta_description(),
 				'datePublished' => get_the_date( DATE_W3C, $post ),
 				'dateModified'  => get_the_modified_date( DATE_W3C, $post ),
@@ -191,7 +203,7 @@ add_action(
 				'@type'      => is_author() ? 'ProfilePage' : 'CollectionPage',
 				'@id'        => $url . '#webpage',
 				'url'        => $url,
-				'name'       => $name,
+				'name'       => vr_schema_text( $name ),
 				'isPartOf'   => array( '@id' => $home . '#website' ),
 				'inLanguage' => 'fr-FR',
 				'breadcrumb' => array( '@id' => $url . '#breadcrumb' ),
@@ -207,7 +219,7 @@ add_action(
 				'@context' => 'https://schema.org',
 				'@graph'   => $graph,
 			),
-			JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE
+			JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG
 		) . "</script>\n";
 	},
 	5
