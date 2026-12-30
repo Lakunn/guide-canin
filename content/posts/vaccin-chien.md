@@ -48,7 +48,7 @@ Les vétérinaires distinguent les vaccins **essentiels**, conseillés pour tous
 |---|---|---|---|
 | Maladie de Carré | C | Virus qui atteint les poumons, l'intestin puis le système nerveux | Tous (essentiel) |
 | Hépatite de Rubarth | H | Adénovirus qui atteint le foie | Tous (essentiel) |
-| Parvovirose | P | Virus qui provoque des diarrhées hémorragiques, souvent mortelles chez le chiot | Tous (essentiel) |
+| Parvovirose | P | Virus qui provoque des [diarrhées](/chien-diarrhee-que-faire/) hémorragiques, souvent mortelles chez le chiot | Tous (essentiel) |
 | Leptospirose | L | Bactérie transmise par l'urine de rongeurs et les eaux stagnantes, transmissible à l'homme | Chiens qui sortent à la campagne, près de l'eau ou au contact de rongeurs |
 | Toux du chenil | Pi (parainfluenza), parfois Bordetella | Toux contagieuse entre chiens | Chiens en pension, en club, en exposition |
 | Rage | R | Maladie mortelle transmissible à l'homme | Obligatoire dans les cas ci-dessus |

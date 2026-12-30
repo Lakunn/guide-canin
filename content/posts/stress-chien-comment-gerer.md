@@ -25,7 +25,7 @@ sources:
   - "Vieira de Castro A. C. et al., Does training method matter? Evidence for the negative impact of aversive-based methods on companion dog welfare, PLOS ONE, 2020 : https://doi.org/10.1371/journal.pone.0225023"
 ---
 
-Un chien stressé ne tremble pas forcément. Il commence par de petits signaux qu'on remarque peu : il bâille alors qu'il n'est pas fatigué, se lèche les babines, détourne la tête ou se fige. Si vous les repérez tôt, éloignez-le de ce qui l'inquiète, parlez calmement, et laissez-le souffler. Si le stress devient fréquent, cherchez la cause, et pensez d'abord à la douleur.
+Un chien stressé ne tremble pas forcément, et [un chien qui tremble](/chien-qui-tremble/) n'est pas toujours stressé. Il commence par de petits signaux qu'on remarque peu : il bâille alors qu'il n'est pas fatigué, se lèche les babines, détourne la tête ou se fige. Si vous les repérez tôt, éloignez-le de ce qui l'inquiète, parlez calmement, et laissez-le souffler. Si le stress devient fréquent, cherchez la cause, et pensez d'abord à la douleur.
 
 ## Les signes du stress, du plus discret au plus visible
 

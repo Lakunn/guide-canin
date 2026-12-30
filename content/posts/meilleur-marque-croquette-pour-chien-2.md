@@ -92,7 +92,7 @@ Consultez avant de changer d'alimentation dans ces cas :
 
 - votre chien est un chiot, un chien âgé, malade ou sous traitement ;
 - il perd ou prend du poids sans raison apparente ;
-- il présente des diarrhées, des vomissements ou des démangeaisons après un changement d'aliment ;
+- il présente [des diarrhées](/chien-diarrhee-que-faire/), des vomissements ou des démangeaisons après un changement d'aliment ;
 - vous voulez passer à une ration ménagère ou crue, qui demande un équilibrage précis.
 
 Certains régimes (obésité, allergies) ne sont disponibles que chez le vétérinaire d'après Merck.
