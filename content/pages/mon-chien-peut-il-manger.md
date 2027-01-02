@@ -56,7 +56,7 @@ Beaucoup d'aliments du quotidien peuvent servir de friandises saines, s'ils sont
 - **légumes** : carotte, courgette, concombre, haricots verts, citrouille cuite ;
 - **fruits** : pomme sans trognon ni pépins, banane, myrtilles, fraises, pastèque sans pépins ni écorce ;
 - **protéines** : poulet ou poisson cuits sans os ni arêtes, œuf cuit ;
-- **féculents** : riz cuit nature.
+- **féculents** : riz cuit nature, [lentilles bien cuites](/chien-lentilles/) en très petite quantité.
 
 Ces extras comptent dans la ration du jour : le [calculateur de ration](/outils/calculateur-ration-chien/) vous aide à garder le bon total.
 

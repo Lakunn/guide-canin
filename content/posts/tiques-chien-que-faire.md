@@ -99,7 +99,7 @@ Dites au vétérinaire qu'il a eu une tique, et à quelle date. C'est souvent ce
 
 Presque toute l'année, et pas seulement l'été. La tique de la piroplasmose, *Dermacentor reticulatus*, est surtout active au printemps et à l'automne : une étude menée dans le Jura a montré que les cas de piroplasmose suivaient ces deux pics d'activité. Elle reste active pendant les hivers doux. Les endroits à risque sont les herbes hautes, les lisières de bois, les friches et les bords de chemins, y compris en ville.
 
-Après chaque sortie dans l'herbe, passez la main à rebrousse-poil sur ces zones, où les tiques se logent le plus souvent : tête et oreilles (dedans et derrière), cou sous le collier, aisselles, entre les doigts, aine et ventre.
+Après chaque sortie dans l'herbe, surtout si votre [chien en mange](/chien-mange-de-l-herbe/), passez la main à rebrousse-poil sur ces zones, où les tiques se logent le plus souvent : tête et oreilles (dedans et derrière), cou sous le collier, aisselles, entre les doigts, aine et ventre.
 
 ## Comment protéger votre chien des tiques
 

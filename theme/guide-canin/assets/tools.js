@@ -155,6 +155,7 @@
     ['agrumes', 'warn', 'Orange ou mandarine en petite quantité sans peau ni pépins ; acides, souvent peu appréciés.'],
     ['miel', 'warn', 'Très sucré : exceptionnellement et en très petite quantité.'],
     ['thon en conserve', 'warn', 'Occasionnellement, au naturel : salé et riche en mercure s\'il est donné souvent.'],
+    ['lentilles', 'warn', 'Bien cuites à l\'eau, nature, en très petite quantité. Jamais crues, ni cuisinées avec de l\'oignon ou de l\'ail.'],
     ['carotte', 'ok', 'Crue ou cuite, nature : une friandise peu calorique.'],
     ['pomme', 'ok', 'Sans trognon ni pépins, en morceaux.'],
     ['banane', 'ok', 'En petite quantité : sucrée.'],

@@ -84,7 +84,7 @@ Les probiotiques n'ont pas causé d'effet indésirable dans ces essais. Vous pou
 
 ## Pourquoi mon chien a-t-il la diarrhée ?
 
-- **Il a mangé autre chose** : poubelle, restes de fête, herbe souillée, croquettes changées du jour au lendemain. C'est la première piste chez un adulte en forme.
+- **Il a mangé autre chose** : poubelle, restes de fête, [herbe souillée](/chien-mange-de-l-herbe/), croquettes changées du jour au lendemain. C'est la première piste chez un adulte en forme.
 - **Des parasites** : vers ou giardia, fréquents chez le chiot. Une analyse de selles les repère.
 - **Un virus** : la parvovirose, souvent mortelle chez le chiot non vacciné. Vérifiez où en sont [ses vaccins](/vaccin-chien/).
 - **Le stress** : pension, déménagement, trajet. Les selles redeviennent normales avec le calme.

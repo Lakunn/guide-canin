@@ -63,7 +63,7 @@ Aucune des pages lues ne chiffre la durée d'une transition entre deux aliments.
 
 ## Croquettes sans céréales : meilleures ou à éviter ?
 
-Ni l'un ni l'autre, d'après ce que nous avons pu lire. Le Manuel Merck (version professionnelle, août 2025) rappelle qu'une enquête de la FDA, lancée en 2018, porte sur un possible lien entre certains régimes sans céréales et une maladie cardiaque (cardiomyopathie dilatée non héréditaire). Le manuel indique que tous les régimes de ce type ne sont pas concernés, que certains avis suggèrent d'éviter les légumineuses parmi les 10 premiers ingrédients, et que la causalité n'est pas prouvée.
+Ni l'un ni l'autre, d'après ce que nous avons pu lire. Le Manuel Merck (version professionnelle, août 2025) rappelle qu'une enquête de la FDA, lancée en 2018, porte sur un possible lien entre certains régimes sans céréales et une maladie cardiaque (cardiomyopathie dilatée non héréditaire). Le manuel indique que tous les régimes de ce type ne sont pas concernés, que certains avis suggèrent d'éviter les légumineuses parmi les 10 premiers ingrédients, et que la causalité n'est pas prouvée. Le détail des études est dans [les lentilles et le chien](/chien-lentilles/).
 
 Cela veut dire qu'il n'y a pas de raison de choisir « sans céréales » par défaut, ni de s'en alarmer : si votre chien est allergique ou si un vétérinaire le prescrit, la question se règle avec lui. Voir aussi [les croquettes pour un chien atopique](/quelles-sont-les-meilleures-croquettes-pour-chien-avec-dermatite-atopique-2/).
 
